@@ -1,0 +1,20 @@
+{
+  "name": "kitten_text_processing",
+  "package": "kitten-text-processing",
+  "version": "1.0.0",
+  "title": "مكتبة kitten_text_processing للغة APL",
+  "description": "مكتبة kitten_text_processing للغة APL. كلمات عربية للغة APL تلف حزمة kitten_text_processing.",
+  "entry": "kitten_text_processing_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kitten-text-processing"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kitten_text_processing"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kitten_text_processing"
+}
